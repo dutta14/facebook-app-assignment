@@ -1,5 +1,7 @@
 # Responsive Website to Emulate Facebook
 
+This project was an assignment for CS 571 (Web Technologies) in Spring 2017.
+
 A responsive website created using <b>Bootstrap 3</b>.
 
 Data is retrieved in the PHP file using the <i>FB PHP SDK</i>, and a consolidated JSON is sent back to the client using <b>AJAX</b>. The client html file processes this JSON and displays proper tables and lists using dynamic views created with <b>AngularJS </b>. 
